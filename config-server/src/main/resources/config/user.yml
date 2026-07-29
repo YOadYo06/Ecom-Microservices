@@ -1,0 +1,33 @@
+server:
+  port: 8083
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+    register-with-eureka: true
+    fetch-registry: true
+
+jwt:
+  secret: Qw8vZ2pLr9sT1uXy4zB7cV6nP0eR5aS3dF8hJ2kL6mN1qW4tU
+  access-token-expiration: 900000
+  refresh-token-expiration: 604800000
+  clock-skew: 300000
+
+cors:
+  allowed-origins: ${CORS_ORIGINS:http://localhost:3000,http://localhost:8080}
+  allowed-methods: POST,GET,PUT,DELETE,OPTIONS
+  allowed-headers: "*"
+  allow-credentials: true
+
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ecommerce
+    username: postgres
+    password: roblox
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
