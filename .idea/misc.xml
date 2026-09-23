@@ -4,12 +4,20 @@
   <component name="MavenProjectsManager">
     <option name="originalFiles">
       <list>
+        <option value="$PROJECT_DIR$/service/user/pom.xml" />
+        <option value="$PROJECT_DIR$/service/audit/pom.xml" />
+        <option value="$PROJECT_DIR$/service/order/pom.xml" />
+        <option value="$PROJECT_DIR$/service/gateway/pom.xml" />
+        <option value="$PROJECT_DIR$/service/payment/pom.xml" />
+        <option value="$PROJECT_DIR$/service/product/pom.xml" />
+        <option value="$PROJECT_DIR$/service/discovery/pom.xml" />
+        <option value="$PROJECT_DIR$/service/notification/pom.xml" />
+        <option value="$PROJECT_DIR$/service/config-server/pom.xml" />
         <option value="$PROJECT_DIR$/pom.xml" />
-        <option value="$PROJECT_DIR$/discovery-server/pom.xml" />
       </list>
     </option>
   </component>
-  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="graalvm-jdk-21" project-jdk-type="JavaSDK">
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_24" default="true" project-jdk-name="openjdk-24" project-jdk-type="JavaSDK">
     <output url="file://$PROJECT_DIR$/out" />
   </component>
 </project>
